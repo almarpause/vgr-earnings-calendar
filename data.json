@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26T15:40:38+01:00",
+ "updated": "2026-12-02T08:37:44+01:00",
  "events": [
   {
    "id": "inditex-h1-fy2026",
@@ -701,7 +701,7 @@
    "date": "2026-12-02",
    "time": "before market",
    "confidence": "confirmed",
-   "reported": false,
+   "reported": true,
    "source": "https://www.inditex.com/itxcomweb/en/investors/financial-calendar",
    "brief_url": null
   },
